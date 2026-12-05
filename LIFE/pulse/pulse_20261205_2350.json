@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-05T23:50:02.670128",
+  "mode": "pulse",
+  "checks": {
+    "VOLTRON": {
+      "status": "ALIVE",
+      "pushed_at": "2026-05-22",
+      "open_issues": 1
+    },
+    "MOTHER-BRAIN": {
+      "status": "ALIVE",
+      "pushed_at": "2026-12-05",
+      "open_issues": 2
+    },
+    "NOMADZ-0": {
+      "status": "ALIVE",
+      "pushed_at": "2026-12-05",
+      "open_issues": 5
+    },
+    "monolith-v.1": {
+      "status": "ALIVE",
+      "pushed_at": "2026-12-05",
+      "open_issues": 0
+    }
+  },
+  "all_alive": true
+}
